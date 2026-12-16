@@ -1,0 +1,76 @@
+{
+  "data_quality": {
+    "raw_shape": [
+      267,
+      9
+    ],
+    "clean_shape": [
+      267,
+      14
+    ],
+    "missing_values_raw": 0,
+    "missing_values_clean": 0,
+    "duplicate_rows_raw": 0,
+    "duplicate_rows_clean": 0,
+    "num_states": 27,
+    "num_regions": 5,
+    "regions": [
+      "East",
+      "North",
+      "Northeast",
+      "South",
+      "West"
+    ],
+    "date_start": "2020-01-31",
+    "date_end": "2020-10-31",
+    "num_months": 10
+  },
+  "overall_mean_unemployment_rate": 12.24,
+  "overall_median_unemployment_rate": 9.65,
+  "overall_max_unemployment_rate": 75.85,
+  "peak_month": {
+    "month": "May 2020",
+    "mean_rate": 23.24
+  },
+  "lowest_month": {
+    "month": "Oct 2020",
+    "mean_rate": 8.03
+  },
+  "highest_region": {
+    "region": "North",
+    "mean_rate": 15.89
+  },
+  "lowest_region": {
+    "region": "West",
+    "mean_rate": 8.24
+  },
+  "highest_state": {
+    "state": "Haryana",
+    "mean_rate": 27.48,
+    "max_rate": 43.22
+  },
+  "lowest_state": {
+    "state": "Meghalaya",
+    "mean_rate": 3.87
+  },
+  "covid_phase_summary": {
+    "Pre-Lockdown (Jan-Mar)": {
+      "count": 79,
+      "mean": 9.76,
+      "median": 7.54,
+      "max": 32.67
+    },
+    "Lockdown Shock (Apr-May)": {
+      "count": 53,
+      "mean": 22.75,
+      "median": 18.71,
+      "max": 75.85
+    },
+    "Post-Lockdown Recovery (Jun-Oct)": {
+      "count": 135,
+      "mean": 9.56,
+      "median": 8.34,
+      "max": 33.5
+    }
+  }
+}
